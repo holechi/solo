@@ -1,0 +1,6 @@
+{
+  "name": "SoloLife Lab Newsroom",
+  "description": "솔로들의 취미 라이프를 케어하는 스타트업 '솔로라이프랩(SoloLife Lab)'의 브랜드 뉴스룸. 혼자 보내는 시간의 가치를 제안하고 나눕니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
